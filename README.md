@@ -29,17 +29,17 @@ A virtualized Unified Communications and VoIP telephony lab built in **VMware Wo
 ## 📸 Screenshots & Evidence
 
 ### 1. IssabelPBX System Dashboard (`192.168.25.100`)
-![IssabelPBX Dashboard](issabel-voip-pbx-lab
-/Dashboard.png).
+![IssabelPBX Dashboard](Dashboard.png)
 
 ### 2. PJSIP Extensions Configuration (`110: Hichem` & `111: Chakib`)
-![PJSIP Extensions](screenshots/pjsip-extensions.png)
+![PJSIP Extensions](Extentions%20Configuration.png)
 
 ### 3. Zoiper Incoming Call Signaling
-![Zoiper Incoming Call](screenshots/zoiper-incoming-call.png)
+![Zoiper Incoming Call](Incoming%20Call%20Signalling1.png)
 
 ### 4. Active VoIP Call Established (`110` ↔ `111`)
-![Zoiper Active Call](screenshots/zoiper-active-call.png)
+![Zoiper Active Call](Active%20Call%20Established.png)
+
 
 ## 🧠 Lessons Learned & Troubleshooting
 * Configured Issabel to act as the central DHCP server for the isolated VMware network segment so softphone clients obtain valid IP and gateway settings automatically without external router dependencies.
