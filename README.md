@@ -29,7 +29,8 @@ A virtualized Unified Communications and VoIP telephony lab built in **VMware Wo
 ## 📸 Screenshots & Evidence
 
 ### 1. IssabelPBX System Dashboard (`192.168.25.100`)
-![IssabelPBX Dashboard](screenshots/Active Call Established.png).
+![IssabelPBX Dashboard](issabel-voip-pbx-lab
+/Dashboard.png).
 
 ### 2. PJSIP Extensions Configuration (`110: Hichem` & `111: Chakib`)
 ![PJSIP Extensions](screenshots/pjsip-extensions.png)
