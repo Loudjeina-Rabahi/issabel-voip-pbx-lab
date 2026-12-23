@@ -1,4 +1,7 @@
 # Issabel VoIP / IP-PBX & DHCP Server Lab
+![Platform](https://img.shields.io/badge/Platform-IssabelPBX%20%2F%20Rocky%20Linux-5E35B1?style=for-the-badge)
+![Protocol](https://img.shields.io/badge/Protocol-PJSIP%20%26%20RTP-008080?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Focus-VoIP%20Telephony%20%26%20DHCP-0078D6?style=for-the-badge)
 
 A virtualized Unified Communications and VoIP telephony lab built in **VMware Workstation** using **Issabel (Rocky Linux / Asterisk-based IP-PBX)** acting as both the **DHCP Server** and **VoIP PBX** for two Windows 10 virtual endpoints running **Zoiper**.
 
